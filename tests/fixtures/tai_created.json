@@ -1,0 +1,13 @@
+{
+    "data": {
+        "createdAt": 1765184807.56,
+        "id": "a1b2c3d4-0000-4000-8000-000000000001",
+        "knowledgeBases": [],
+        "name": "Customer Support Assistant",
+        "systemPrompt": "You are a friendly and helpful customer support assistant.",
+        "summary": "AI to help with common customer questions.",
+        "updatedAt": 1765184807.56
+    },
+    "message": "Tailored AI created successfully",
+    "success": true
+}

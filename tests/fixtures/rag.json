@@ -1,0 +1,24 @@
+{
+    "success": true,
+    "message": "Chat completion created successfully",
+    "data": {
+        "model": "gpt-4o",
+        "role": "assistant",
+        "content": "Here is a summary of your Q2 report [1].",
+        "finishReason": "stop",
+        "usage": {"promptTokens": 152, "completionTokens": 74, "totalTokens": 226},
+        "citations": [
+            {
+                "index": 1,
+                "source": {
+                    "documentId": "00000000-0000-4000-8000-000000000002",
+                    "documentName": "Document Name.pdf",
+                    "knowledgeBaseId": "00000000-0000-4000-8000-000000000003",
+                    "pageContent": "Document Content ...",
+                    "pageNumber": 2
+                },
+                "sourceType": "document"
+            }
+        ]
+    }
+}

@@ -1,0 +1,22 @@
+{
+    "costs": [
+        {
+            "id": "00000000-0000-4000-8000-000000000004",
+            "name": "John Doe",
+            "email": "john.doe@example.com",
+            "freeCredit": 100.0,
+            "totalCost": 57.25,
+            "clientType": "USER"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000005",
+            "name": "Integration Client",
+            "email": null,
+            "freeCredit": 5000,
+            "totalCost": 0.0,
+            "clientType": "API_CLIENT"
+        }
+    ],
+    "totalClients": 2,
+    "totalCost": 57.25
+}

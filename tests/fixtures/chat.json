@@ -1,0 +1,14 @@
+{
+    "success": true,
+    "message": "Chat completion created successfully",
+    "method": "POST",
+    "path": "/api/v1/llm/chat",
+    "timestamp": "2025-12-10T09:09:58.672269+00:00Z",
+    "data": {
+        "role": "assistant",
+        "model": "gpt-6.1-terra",
+        "content": "OK",
+        "finishReason": "stop",
+        "usage": {"promptTokens": 195, "completionTokens": 5, "totalTokens": 200}
+    }
+}

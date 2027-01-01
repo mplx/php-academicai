@@ -1,0 +1,18 @@
+{
+    "data": {
+        "id": "kb-uuid-1",
+        "name": "Product Documentation",
+        "state": "ready",
+        "documents": [
+            {
+                "id": "doc-uuid-1",
+                "name": "manual.pdf",
+                "sizeBytes": 1024000,
+                "pageCount": 50,
+                "lastUpdated": 1700000000.0,
+                "indexed": true
+            }
+        ]
+    },
+    "message": "Knowledge Base retrieved successfully"
+}

@@ -1,0 +1,10 @@
+{
+    "data": {
+        "id": "new-kb-uuid",
+        "name": "New Product Documentation",
+        "state": "created",
+        "documents": []
+    },
+    "message": "Knowledge Base created successfully",
+    "success": true
+}

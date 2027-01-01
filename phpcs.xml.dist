@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<ruleset name="academicai">
+    <description>PSR-2. php-cs-fixer formats to it, this checks it.</description>
+    <arg name="extensions" value="php"/>
+    <arg value="p"/>
+    <file>src</file>
+    <file>tests</file>
+    <file>examples</file>
+    <rule ref="PSR2"/>
+    <!-- rag.php is a script with one function -->
+    <rule ref="PSR1.Files.SideEffects">
+        <exclude-pattern>examples/*</exclude-pattern>
+    </rule>
+</ruleset>

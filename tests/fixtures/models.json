@@ -1,0 +1,26 @@
+{
+    "data": [
+        {
+            "contextWindow": 200000,
+            "costs": [
+                {"cost": 0.0025, "costType": "input_tokens"},
+                {"cost": 0.00125, "costType": "input_tokens"},
+                {"cost": 0.01, "costType": "output_tokens"},
+                {"cost": 0.005, "costType": "per_tool_call"}
+            ],
+            "modelName": "gpt-5-large",
+            "outputTokenLimit": 100000
+        },
+        {
+            "contextWindow": 128000,
+            "costs": [],
+            "modelName": "mistral-large-2411",
+            "outputTokenLimit": 4096
+        }
+    ],
+    "message": "Models list retrieved successfully",
+    "method": "GET",
+    "path": "/api/v1/llm/models",
+    "success": true,
+    "timestamp": "2025-12-10T09:09:58.672269+00:00Z"
+}

@@ -1,0 +1,39 @@
+# SPDX-License-Identifier: LGPL-3.0-only
+#
+# A tag MAJOR.MINOR.PATCH (no v) is a release.
+# Packagist reads the tag itself through its GitHub hook.
+
+name: release
+
+on:
+  push:
+    tags: ["[0-9]+.[0-9]+.[0-9]+"]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    uses: ./.github/workflows/test.yml
+
+  release:
+    needs: test
+    if: github.server_url == 'https://github.com'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      actions: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: The changelog's section is the release notes
+        run: |
+          set -eu
+          awk -v tag="$GITHUB_REF_NAME" '/^## /{on = ($2 == tag); next} on' CHANGELOG.md > notes.md
+          grep -q '[^[:space:]]' notes.md || { echo "::error::CHANGELOG.md has no section $GITHUB_REF_NAME"; exit 1; }
+          gh release create "$GITHUB_REF_NAME" --verify-tag --title "$GITHUB_REF_NAME" --notes-file notes.md
+      # The Pages environment admits only the default branch, so the book is
+      # published by a run there, not by this one.
+      - name: Publish the documentation
+        run: gh workflow run docs.yml --repo "$GITHUB_REPOSITORY" --ref "${{ github.event.repository.default_branch }}"

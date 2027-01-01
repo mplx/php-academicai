@@ -1,0 +1,28 @@
+# SPDX-License-Identifier: LGPL-3.0-only
+#
+# Build the book from docs/ with Grimoire and publish it to GitHub Pages. The
+# site root is the book at the highest release tag; until the first release, main.
+# A pull request builds the book and publishes nothing. `uses` and `image` are
+# pinned to the same Grimoire release.
+
+name: docs
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  pages:
+    if: github.server_url == 'https://github.com'
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: jennifer-language/grimoire/.github/workflows/docs-pages.yml@0.13.0
+    with:
+      image: ghcr.io/jennifer-language/grimoire:0.13.0

@@ -1,0 +1,50 @@
+{
+    "name": "mplx/academicai",
+    "description": "A client for the Academic AI API: chat with RAG, knowledge bases, tailored AIs, costs",
+    "type": "library",
+    "license": "LGPL-3.0-only",
+    "keywords": ["academicai", "llm", "ai", "chat", "rag", "knowledge-base", "api"],
+    "homepage": "https://mplx.github.io/php-academicai/",
+    "authors": [
+        {
+            "name": "mplx",
+            "email": "mplx@jennifer-lang.dev"
+        }
+    ],
+    "support": {
+        "docs": "https://mplx.github.io/php-academicai/",
+        "issues": "https://github.com/mplx/php-academicai/issues",
+        "source": "https://github.com/mplx/php-academicai"
+    },
+    "require": {
+        "php": "^8.4",
+        "ext-curl": "*",
+        "ext-mbstring": "*"
+    },
+    "require-dev": {
+        "friendsofphp/php-cs-fixer": "^3.95",
+        "phpstan/phpstan": "^2.4",
+        "phpunit/phpunit": "^13.5",
+        "squizlabs/php_codesniffer": "^4.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Mplx\\Academicai\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Mplx\\Academicai\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "check": ["@style", "@analyse", "@test"],
+        "style": ["php-cs-fixer check --diff", "phpcs"],
+        "fix": "php-cs-fixer fix",
+        "analyse": "phpstan analyse --memory-limit=1G",
+        "test": "phpunit"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}

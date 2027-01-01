@@ -1,0 +1,5 @@
+{
+    "data": {"id": "new-document-uuid", "name": "notes.txt"},
+    "message": "File uploaded successfully.",
+    "success": true
+}

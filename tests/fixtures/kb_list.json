@@ -1,0 +1,8 @@
+{
+    "data": [
+        {"id": "kb-uuid-1", "name": "Product Documentation", "state": "ready", "documents": []},
+        {"id": "kb-uuid-2", "name": "Internal Policies", "state": "processing"}
+    ],
+    "message": "Knowledge Bases retrieved successfully",
+    "success": true
+}

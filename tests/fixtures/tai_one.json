@@ -1,0 +1,13 @@
+{
+    "data": {
+        "id": "a1b2c3d4",
+        "name": "Helper",
+        "summary": "Helps.",
+        "systemPrompt": "Answer in German.",
+        "knowledgeBases": ["kb-uuid-1"],
+        "createdAt": 1765184807,
+        "updatedAt": 1765184900.5
+    },
+    "message": "Tailored AI retrieved successfully",
+    "success": true
+}

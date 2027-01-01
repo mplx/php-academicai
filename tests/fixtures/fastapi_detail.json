@@ -1,0 +1,6 @@
+{
+    "detail": [
+        {"loc": ["body", "model"], "msg": "Field required", "type": "missing"},
+        {"loc": ["body", "messages"], "msg": "Field required", "type": "missing"}
+    ]
+}
