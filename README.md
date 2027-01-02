@@ -70,10 +70,6 @@ documentation in `docs/` is built with
    from it; `release.yml` runs the tests, creates the GitHub release and
    publishes the documentation.
 
-Once, before the first release: submit the repository at
-<https://packagist.org/packages/submit> (its GitHub hook then reports new tags),
-and set Settings > Pages > Source to "GitHub Actions".
-
 ## Licence
 
 LGPL-3.0-only, see [LICENSE](https://github.com/mplx/php-academicai/blob/main/LICENSE).
